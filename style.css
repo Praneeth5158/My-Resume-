@@ -1,0 +1,41 @@
+*{
+    margin:0;
+    padding:0;
+}
+.section{
+    font-weight:bold;
+    font-size:30px;
+    color:green;
+    border-bottom:3px solid green;
+}
+.section-content{
+    margin:10px 0;
+    font-size:17px;
+}
+.skills{
+    background-color:green;
+    margin:20px 20px 10px 0;
+    display:inline-block;
+    border-radius:10px;
+    padding:10px;
+    color:white;
+}
+button{
+    background-color:green;
+    border-radius:5px;
+    padding:5px;
+    color:white;
+    border:none;
+    margin:5px 0;
+}
+button:hover{
+    background-color:rgb(0, 109, 0);
+    transition:0.5s;
+    cursor:pointer;
+}
+footer{
+    background-color:rgb(44, 42, 42);
+    color:white;
+    text-align:center;
+    padding:20px;
+}

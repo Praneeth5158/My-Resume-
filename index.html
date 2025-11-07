@@ -4,21 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bio data</title>
-    <style>
-        *{
-            margin:0;
-            padding:0;
-        }
-        .section{
-            font-weight:bold;
-            font-size:25px;
-            color:green;
-            border-bottom:3px solid green;
-        }
-        .section-content{
-            margin:10px 0;
-        }
-    </style>
+    <link href="style.css" rel="stylesheet">
 </head>
 <body style="background-color: rgb(241, 235, 235);">
     <header>
@@ -31,6 +17,7 @@
         "
         >
         Praneeth Bio Data</h1>
+    </header>
         <div style="
             margin:auto; 
             max-width:800px;
@@ -38,23 +25,61 @@
             padding:20px;
             margin-top:20px;
             border-radius:10px;
-
+            box-shadow:1px 1px 20px 0px black;
+            margin-bottom:20px;
             ">
-            <p class="section">Personal Details</p>
-            <p class="section-content"><strong>Name :</strong>Yamanuri Praneeth</p>
-            <p class="section-content"><strong>Age :</strong>20</p>
-            <p class="section-content"><strong>Location :</strong>Paramaturu,BandiAtmakur,Nandyal</p>
+            <div class="section-container">
+                <p class="section">Personal Details</p>
+                <p class="section-content"><strong>Name :</strong>Yamanuri Praneeth</p>
+                <p class="section-content"><strong>Age :</strong>20</p>
+                <p class="section-content"><strong>Location :</strong>Paramaturu,BandiAtmakur,Nandyal</p>
+            </div>
 
-            <p class="section">Education</p>
-            <p class="section-content">B.Tech in Computer Science</p>
+            <div class="section-container">
+                <p class="section">Education</p>
+                <p class="section-content">B.Tech in Computer Science</p>
+            </div>
 
-            <p class="section">About</p>
-            <p class="section-content">I am a pre-final year B.Tech CSE student at Saveetha School of Engineering.
-            My interests include software development, problem-solving, and web technologies.
-            I am skilled in Python, HTML, CSS, and SQL.
-            to gain real-world experience through internships and contribute effectively to projects while learning from industry professionals.</p>
+            <div class="section-container">
+                <p class="section">About</p>
+                <p class="section-content">I am a pre-final year B.Tech CSE student at Saveetha School of Engineering.
+                My interests include software development, problem-solving, and web technologies.
+                I am skilled in Python, HTML, CSS, and SQL.
+                to gain real-world experience through internships and contribute effectively to projects while learning from industry professionals.</p>
+            </div>
+
+            <div>
+                <p class="section">Skills</p>
+                <span class="skills">HTML</span>
+                <span class="skills">CSS</span>
+                <span class="skills">Python</span>
+                <span class="skills">My SQL</span>
+                <span class="skills">Java Script (Basics)</span>
+            </div>
+
+            <div>
+                <p class="section">Contact</p>
+                <p class="section-content"><strong>Email :</strong>praneethyamanuri@gmail.com</p>
+                <p class="section-content"><strong>Number :</strong>6304776432</p>
+            </div>
+
+            <button>Show more details</button>
+
+            <div class="additional-details" style="display:none;">
+                <div>
+                    <p class="section">Hobbies</p>
+                    <p class="section-content">Doing Meditation</p>
+                    <p class="section-content">Watching Movies</p>
+                </div>
+
+                <div>
+                    <p class="section">Experience</p>
+                    <p class="section-content">Fresher</p>
+                </div>
+            </div>
         </div>
-        
-    </header>
+        <footer >
+          <p>&copy; Yamanuri Praneeth | <a style="color:rgb(6, 255, 6);">Privacy Policy</a></p>          
+        </footer>
 </body>
 </html>
